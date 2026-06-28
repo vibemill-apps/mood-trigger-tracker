@@ -63,3 +63,4 @@ export const narrativeParagraphs = [
   'By Friday, May 16, you logged 8.5 hours of sleep, one cup of caffeine, and four hours of social time. Your mood hit 9 — a near-perfect day. The contrast with Wednesday, May 14, is instructive: similar workload (6 vs. 5), but sleep was 7 hours and caffeine was 3 cups. Your mood was 6, not terrible, but noticeably lower. The data suggests that even modest changes in sleep and caffeine create measurable differences in how you feel.',
 ];
 // idk
+// not sure why
