@@ -62,3 +62,4 @@ export const narrativeParagraphs = [
   'Perhaps the starkest signal came from workload itself. The correlation coefficient between workload and mood was -0.81, making it the single strongest predictor in your dataset. When workload hit 9 or 10, your sleep also suffered — those nights averaged 4.5 hours, creating a feedback loop that took two days to break.',
   'By Friday, May 16, you logged 8.5 hours of sleep, one cup of caffeine, and four hours of social time. Your mood hit 9 — a near-perfect day. The contrast with Wednesday, May 14, is instructive: similar workload (6 vs. 5), but sleep was 7 hours and caffeine was 3 cups. Your mood was 6, not terrible, but noticeably lower. The data suggests that even modest changes in sleep and caffeine create measurable differences in how you feel.',
 ];
+// idk
